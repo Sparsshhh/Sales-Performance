@@ -118,7 +118,7 @@ Understand who AdventureWorks' customers are, segment them meaningfully, and ide
 
 ## Project File
 
-The full interactive `.pbix` file is available in this repository: [`Udemy_Power_BI_Project.pbix`](Udemy_Power_BI_Project.pbix)
+The full interactive `.pbix` file is available in this repository: [`Udemy Power BI Project.pbix`](Udemy%20Power%20BI%20Project.pbix)
 
 ---
 
