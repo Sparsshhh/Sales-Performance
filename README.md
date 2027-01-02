@@ -2,6 +2,8 @@
 
 AdventureWorks is a bike and accessories retailer selling across North America, Europe, and the Pacific region. This dashboard provides insight into revenue, profit, order volume, returns, customer segmentation, and product performance to support data-driven business decisions.
 
+I built this while following a Power BI course on Udemy. AdventureWorks is Microsoft's sample company, so none of this is real sales data.
+
 **Tools used:** Power BI Desktop, Power Query, DAX, Data Modeling (Star Schema)
 
 ---
